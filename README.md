@@ -1,61 +1,35 @@
 <div align="center">
 
-## Technology Stack
+# JOAQUÍN CARPIO
+### SOFTWARE ENGINEER · FOUNDER, SOLIDBIT
 
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <strong><sub>01 / LANGUAGES</sub></strong>
-      <br><br>
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,cs,py,go&amp;theme=dark">
-        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,js,cs,py,go&amp;theme=light">
-        <img alt="TypeScript, JavaScript, C#, Python, Go" src="https://skillicons.dev/icons?i=ts,js,cs,py,go&amp;theme=light">
-      </picture>
-      <br><br>
-      <sub>TypeScript · JavaScript · C# · Python · Go · SQL</sub>
-    </td>
-    <td width="50%" valign="top">
-      <strong><sub>02 / APPLICATION</sub></strong>
-      <br><br>
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,vite,tailwind,nodejs,express,dotnet&amp;theme=dark">
-        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react,vite,tailwind,nodejs,express,dotnet&amp;theme=light">
-        <img alt="React, Vite, Tailwind CSS, Node.js, Express, .NET" src="https://skillicons.dev/icons?i=react,vite,tailwind,nodejs,express,dotnet&amp;theme=light">
-      </picture>
-      <br><br>
-      <sub>React · Vite · Tailwind CSS · Node.js · Express · ASP.NET Core</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <strong><sub>03 / DATA</sub></strong>
-      <br><br>
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres,sqlite,supabase&amp;theme=dark">
-        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=postgres,sqlite,supabase&amp;theme=light">
-        <img alt="PostgreSQL, SQLite, Supabase" src="https://skillicons.dev/icons?i=postgres,sqlite,supabase&amp;theme=light">
-      </picture>
-      <br><br>
-      <sub>PostgreSQL · SQLite · Supabase</sub>
-    </td>
-    <td width="50%" valign="top">
-      <strong><sub>04 / TOOLING &amp; CLOUD</sub></strong>
-      <br><br>
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git,docker,githubactions&amp;theme=dark">
-        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=git,docker,githubactions&amp;theme=light">
-        <img alt="Git, Docker, GitHub Actions" src="https://skillicons.dev/icons?i=git,docker,githubactions&amp;theme=light">
-      </picture>
-      <br><br>
-      <sub>Git · Docker · GitHub Actions · Railway</sub>
-    </td>
-  </tr>
-</table>
+**I turn operational problems into software people can use.**
 
-<hr>
+Web platforms · Point of sale · Business automation
 
-<p><strong>Contacto</strong><br>
-<a href="mailto:lawlieeet@outlook.es">lawlieeet@outlook.es</a></p>
+[solidbit.amplify.app](https://solidbit.amplify.app) · [Contact](mailto:lawlieeet@outlook.es)
 
+</div>
+
+---
+
+## Selected work
+
+| Project | What it does |
+| --- | --- |
+| [SolidBit](https://solidbit.amplify.app) | Independent software studio building digital products and business systems. |
+| [Garden Waffle](https://github.com/risejoaquin/stable-ecomerce) | E-commerce and operations flow connecting orders, payments, and kitchen fulfillment. |
+| [Agent Execution Control Loop](https://github.com/risejoaquin/solidbit-agent-execution-control-loop) | Experiments in reliable, controlled execution for software agents. |
+
+## Focus
+
+I work across the full path from requirements to a working release: interfaces, APIs, data, integrations, and deployment. Current work centers on practical software for businesses.
+
+**Core:** TypeScript · JavaScript · Python · C# · SQL  
+**Building with:** React · Node.js · .NET · PostgreSQL · Supabase · Railway · Cloudflare · AWS Amplify
+
+---
+
+<div align="center">
+<sub>DESIGN WITH INTENT. BUILD TO SHIP.</sub>
 </div>
