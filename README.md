@@ -1,59 +1,46 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/risejoaquin/risejoaquin/main/assets/solidbit-profile-banner.svg" alt="SolidBit — software for the work behind the business" width="100%">
+  <img src="https://raw.githubusercontent.com/risejoaquin/risejoaquin/main/assets/solidbit-profile-banner.svg" alt="Software Engineer at SolidBit" width="100%">
 </p>
 
 <p align="center">
-  <a href="https://solidbit.amplify.app"><img src="https://img.shields.io/badge/SOLIDBIT-WEBSITE-14221f?style=for-the-badge&logo=googlechrome&logoColor=75dec4" alt="SolidBit website"></a>
-  <a href="mailto:lawlieeet@outlook.es"><img src="https://img.shields.io/badge/CONTACT-EMAIL-14221f?style=for-the-badge&logo=minutemailer&logoColor=75dec4" alt="Contact SolidBit"></a>
-  <a href="https://github.com/risejoaquin?tab=repositories"><img src="https://img.shields.io/badge/WORK-PUBLIC_REPOSITORIES-14221f?style=for-the-badge&logo=github&logoColor=75dec4" alt="Public repositories"></a>
+  <img src="https://skillicons.dev/icons?i=react,ts,nodejs,dotnet,py,postgres,supabase&theme=dark" alt="React, TypeScript, Node.js, .NET, Python, PostgreSQL, Supabase">
+</p>
+
+<p align="center">
+  <a href="https://solidbit.amplify.app">Portafolio</a> ·
+  <a href="https://wa.me/526623492970">WhatsApp</a> ·
+  <a href="mailto:lawlieeet@outlook.es">Correo</a> ·
+  <a href="https://github.com/risejoaquin?tab=repositories">Repositorios</a>
 </p>
 
 ---
 
-## Software for real operations
+## Qué hacemos
 
-SolidBit designs and builds software around the way a business actually works: from the first workflow to the system people use every day.
+Conectamos **atención, ventas y operación** con software pensado alrededor del trabajo real de cada negocio.
 
-| Area | What we build |
-| --- | --- |
-| **Point of sale** | Checkout, cash management, inventory, thermal printing, and offline operation. |
-| **Digital commerce** | Online storefronts, payment flows, order handling, and customer notifications. |
-| **Business automation** | WhatsApp-led ordering, CRM workflows, and connections between sales and operations. |
-| **Custom web systems** | Responsive websites, internal tools, APIs, and integrations shaped to the business. |
+- **E-commerce:** catálogo, carrito, pagos en línea y administración de pedidos.
+- **Punto de venta:** ventas e inventario, incluso cuando falla internet; sincronización al recuperar conexión.
+- **Automatización:** WhatsApp, Instagram y Facebook conectados con CRM y procesos internos.
+- **Software a medida:** sitios, herramientas internas e integraciones cuando las soluciones existentes no encajan.
 
-## Selected builds
+## Proyectos destacados
 
-### SolidPOS · Point of sale that keeps working offline
-A Windows POS built for store operations: sales continue without internet, then synchronize with the central API when the connection returns. Includes inventory and recipes, cash shifts, thermal tickets, and sales reporting.
+**SolidPOS** · Punto de venta para Windows con operación offline, inventario, turnos de caja, sincronización y tickets térmicos.  
+[Ver repositorio](https://github.com/risejoaquin/POS-FULL-SERVICE)
 
-[View the public repository →](https://github.com/risejoaquin/POS-FULL-SERVICE)
+**Comercio digital** · Tienda en línea con catálogo, checkout de Stripe, webhooks verificados y notificaciones de pedidos.  
+[Ver repositorio](https://github.com/risejoaquin/stable-ecomerce)
 
-### Commerce platform · Storefront to payment
-A full commerce flow with product catalog, cart and checkout, Stripe payment processing, verified webhooks, transactional email, and a PostgreSQL-backed application.
+**SolidBit** · Sitio corporativo y formulario de contacto con validación en servidor, protección contra abuso y despliegue verificado.  
+[Ver sitio](https://solidbit.amplify.app) · [Ver repositorio](https://github.com/risejoaquin/solidbit)
 
-[View the public repository →](https://github.com/risejoaquin/stable-ecomerce)
+**SACL** · Control de ejecución para agentes de software: tareas con dependencias, worktrees aislados y aprobaciones humanas.  
+[Ver repositorio](https://github.com/risejoaquin/solidbit-agent-execution-control-loop)
 
-### SolidBit · Website and contact API
-The public SolidBit site, with a server-side contact endpoint, request validation, rate limiting, automated build checks, and deployment verification.
+## Cómo trabajamos
 
-[Open the site →](https://solidbit.amplify.app) · [View the repository →](https://github.com/risejoaquin/solidbit)
+**Entendemos la operación → definimos el alcance → construimos → validamos → entregamos.**
 
-### SACL · Controlled execution for software agents
-A local control plane for agent workflows: dependency-aware task scheduling, isolated Git worktrees, human approval gates, and an auditable run history.
+Cada solución se diseña según el proceso del negocio; el código, las integraciones y la interfaz responden a ese objetivo.
 
-[View the public repository →](https://github.com/risejoaquin/solidbit-agent-execution-control-loop)
-
-## How projects ship
-
-**Understand the operation → design the system → build the product → verify the release.**
-
-The work spans interface, backend, data, integrations, and deployment. Automated checks and production verification are part of the delivery flow when the project supports them.
-
-## Engineering toolkit
-
-**Frontend** · React · TypeScript · Vite  
-**Backend** · Node.js · ASP.NET Core · Python  
-**Data** · PostgreSQL · SQLite · Supabase  
-**Delivery** · GitHub Actions · Railway · Cloudflare · AWS Amplify
-
-<p align="center"><sub>BUILT AROUND THE WORK. READY FOR THE REAL WORLD.</sub></p>
