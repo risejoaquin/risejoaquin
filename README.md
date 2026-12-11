@@ -53,4 +53,9 @@
   </tr>
 </table>
 
+<hr>
+
+<p><strong>Contacto</strong><br>
+<a href="mailto:lawlieeet@outlook.es">lawlieeet@outlook.es</a></p>
+
 </div>
