@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+  <title id="title">SolidBit — software engineering</title>
+  <desc id="desc">Dark technical banner for SolidBit, building point of sale, commerce, and business automation software.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b0f14"/>
+      <stop offset="1" stop-color="#111a20"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#68e0c2"/>
+      <stop offset="1" stop-color="#43b8a4"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#a6c8c3" stroke-opacity=".045" stroke-width="1"/>
+    </pattern>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="340" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="340" rx="18" fill="url(#grid)"/>
+  <rect x="1" y="1" width="1198" height="338" rx="17" fill="none" stroke="#28363b"/>
+  <circle cx="1050" cy="158" r="115" fill="#48cbb1" opacity=".08" filter="url(#glow)"/>
+  <path d="M885 64h225M885 276h225M885 64v212" fill="none" stroke="#30434a" stroke-width="1"/>
+  <path d="M936 116h37v37h-37zM1004 116h37v37h-37zM1072 116h37v37h-37zM936 184h37v37h-37zM1004 184h37v37h-37zM1072 184h37v37h-37z" fill="none" stroke="#4f7777" stroke-width="1.2"/>
+  <path d="M954 134.5h68M1022.5 135v68M1090.5 135v68M954.5 153v50M973 202.5h118" fill="none" stroke="url(#accent)" stroke-width="2"/>
+  <circle cx="954.5" cy="134.5" r="4" fill="#71e4c7"/>
+  <circle cx="1022.5" cy="202.5" r="4" fill="#71e4c7"/>
+  <circle cx="1090.5" cy="202.5" r="4" fill="#71e4c7"/>
+  <text x="76" y="82" fill="#79d9c3" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="3">PRODUCT ENGINEERING / SONORA, MX</text>
+  <text x="72" y="164" fill="#f2f5f3" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="59" font-weight="750" letter-spacing="1">SOLIDBIT</text>
+  <text x="76" y="207" fill="#c1cdca" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="20" font-weight="450">Software for the work behind the business.</text>
+  <path d="M76 244h46" stroke="url(#accent)" stroke-width="3"/>
+  <text x="76" y="278" fill="#8a9b99" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="600" letter-spacing="2">POINT OF SALE  ·  COMMERCE  ·  AUTOMATION  ·  CUSTOM SYSTEMS</text>
+</svg>
